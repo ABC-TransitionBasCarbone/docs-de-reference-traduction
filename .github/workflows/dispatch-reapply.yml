@@ -1,0 +1,43 @@
+name: Propager les références de traduction
+
+# Quand une table change dans ce repo (push sur la branche par défaut), prévenir les
+# repos consommateurs pour qu'ils réappliquent glossaire/liens/images à toutes leurs
+# pages EN (repository_dispatch « reapply-references », sans rien retraduire).
+
+on:
+  push:
+    branches: [main, develop]
+    paths:
+      - "Glossaire*.xlsx"
+      - "glossaire/**"
+      - "liens-en.csv"
+      - "liens/**"
+      - "images-en.json"
+      - "images/**"
+
+permissions:
+  contents: read
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      # Repos consommateurs à prévenir (un par guide traduit) :
+      #   - methode-bilan-carbone
+      #   - cout-de-l-inaction
+      - name: Envoyer repository_dispatch reapply-references
+        env:
+          GH_TOKEN: ${{ secrets.DISPATCH_PAT }}
+        run: |
+          REPOS="methode-bilan-carbone cout-de-l-inaction"
+          for repo in $REPOS; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" -X POST \
+              -H "Authorization: token $GH_TOKEN" \
+              -H "Accept: application/vnd.github+json" \
+              "https://api.github.com/repos/ABC-TransitionBasCarbone/$repo/dispatches" \
+              -d '{"event_type": "reapply-references"}')
+            echo "$repo → HTTP $code"
+            if [ "$code" != "204" ] && [ "$code" != "200" ]; then
+              echo "::warning::échec du dispatch vers $repo (HTTP $code) — relancer manuellement « Translate FR to EN » avec « réappliquer »"
+            fi
+          done
