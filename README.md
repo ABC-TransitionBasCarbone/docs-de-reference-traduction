@@ -8,7 +8,7 @@ applicatifs internes et externes de l'ABC (méthode Bilan Carbone®, coût de l'
 | Fichier | Rôle | Édition |
 |---|---|---|
 | `Glossaire - V*.xlsx` | Glossaire officiel FR → EN, **un seul onglet « Glossaire » partagé** (si besoin, une colonne « repo » indiquera l'origine d'un terme). Colonnes : `Title` (FR), `Translated title` (EN), `Definition`… Le nom est horodaté : uploader la nouvelle version à la racine, le pipeline prend la plus récente. | Excel → upload (les onglets « Suivi … » servent au suivi interne, ne pas les supprimer) |
-| `liens/<slug>.md` | Liens externes FR → EN du document `<slug>`, en **tableau markdown** (colonnes `fr`, `en`, `Statut`, `pages`). Un lien FR terminé par `*` est un préfixe. Statut : `FR` (colonne EN encore en français), `EN - Validé`, `EN - Proposition à valider`. | Directement sur GitHub (bouton crayon, rendu tableau) |
+| `liens/<slug>.md` | Liens externes FR → EN du document `<slug>`, en **tableau markdown** (colonnes `fr`, `en`, `Statut`, `pages`). Cellules fr/en : `**titre évocateur**<br>URL` — colonne `en` : `**Version anglais**<br>URL` (ou `*(à renseigner)*`). Un lien FR terminé par `*` est un préfixe. Statut : `FR` (colonne EN encore en français), `EN - Validé`, `EN - À valider`. Les URL contiennent des `<wbr>` (retour à la ligne à l'affichage ; ignorés par le script). | Directement sur GitHub (bouton crayon, rendu tableau) |
 | `images/<slug>.md` | Correspondance image FR → image EN du document `<slug>`, en tableau markdown (colonnes `image FR (.gitbook/assets)`, `image EN`). | Directement sur GitHub |
 
 Anciens formats encore lus en repli pendant la transition : `liens-en.csv` / `liens-en.md`
