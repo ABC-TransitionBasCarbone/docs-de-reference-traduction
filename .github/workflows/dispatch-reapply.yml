@@ -10,9 +10,9 @@ on:
     paths:
       - "Glossaire*.xlsx"
       - "glossaire/**"
-      - "liens-en.csv"
+      - "liens-en.*"
       - "liens/**"
-      - "images-en.json"
+      - "images-en.*"
       - "images/**"
 
 permissions:
