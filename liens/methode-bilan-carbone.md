@@ -1,7 +1,7 @@
 # Liens externes FR → EN — methode-bilan-carbone
 
 Édition : directement sur GitHub (tableau markdown). Une URL FR terminée par `*` est un préfixe (`https://x.org/fr/*` → `https://x.org/en/*`).
-Statut : `FR` (colonne EN encore en français), `EN - Validé`, `EN - Proposition à valider`.
+Statut : `FR` (colonne EN encore en français), `EN - Validé`, `EN - Validé`.
 
 | fr | en | Statut | pages |
 |---|---|---|---|
@@ -57,8 +57,8 @@ Statut : `FR` (colonne EN encore en français), `EN - Validé`, `EN - Propositio
 | https://report.ipcc.ch/ar6syr/index.html | https://report.ipcc.ch/ar6syr/index.html | FR | annexes/bibliographie/README.md |
 | https://strapipreprod.s3.eu-west-3.amazonaws.com/nzi_site.png | https://strapipreprod.s3.eu-west-3.amazonaws.com/nzi_site.png | FR | annexes/bibliographie/README.md |
 | https://theshiftproject.org/article/climat-synthese-vulgarisee-6eme-rapport-giec/ | https://theshiftproject.org/article/climat-synthese-vulgarisee-6eme-rapport-giec/ | FR | annexes/bibliographie/README.md |
-| https://unfccc.int/fr/a-propos-des-ndcs/l-accord-de-paris | https://unfccc.int/process-and-meetings/the-paris-agreement | EN - Proposition à valider | annexes/bibliographie/README.md |
-| https://unfccc.int/resource/docs/convkp/kpfrench.pdf | https://unfccc.int/resource/docs/convkp/kpeng.pdf | EN - Proposition à valider | annexes/bibliographie/README.md |
+| https://unfccc.int/fr/a-propos-des-ndcs/l-accord-de-paris | https://unfccc.int/process-and-meetings/the-paris-agreement | EN - Validé | annexes/bibliographie/README.md |
+| https://unfccc.int/resource/docs/convkp/kpfrench.pdf | https://unfccc.int/resource/docs/convkp/kpeng.pdf | EN - Validé | annexes/bibliographie/README.md |
 | https://unric.org/fr/antonio-guterres-le-rapport-dexperts-du-climat-est-une-alerte-rouge-pour-lhumanite/ | https://unric.org/fr/antonio-guterres-le-rapport-dexperts-du-climat-est-une-alerte-rouge-pour-lhumanite/ | FR | annexes/bibliographie/README.md |
 | https://www.bilancarbone-evaluation.com/ | https://www.bilancarbone-evaluation.com/ | FR | annexes/bibliographie/README.md, introduction-au-bilan-carbone-r/0.3-synthese-de-la-methode.md |
 | https://www.bilancarbone-evaluation.com/ressources/bibliographie#ressources-pour-levaluation-des-bilans | https://www.bilancarbone-evaluation.com/ressources/bibliographie#ressources-pour-levaluation-des-bilans | FR | annexes/bibliographie/README.md |
@@ -72,10 +72,10 @@ Statut : `FR` (colonne EN encore en français), `EN - Validé`, `EN - Propositio
 | https://www.guide-communication-climat.fr/ | https://www.guide-communication-climat.fr/ | FR | annexes/bibliographie/README.md |
 | https://www.hautconseilclimat.fr/wp-content/uploads/2023/06/HCC_RANC_2023-VF.pdf | https://www.hautconseilclimat.fr/wp-content/uploads/2023/06/HCC_RANC_2023-VF.pdf | FR | annexes/bibliographie/README.md |
 | https://www.hautconseilclimat.fr/wp-content/uploads/2023/10/HCC_Rapport_GP_2023_VF_cor-1.pdf | https://www.hautconseilclimat.fr/wp-content/uploads/2023/10/HCC_Rapport_GP_2023_VF_cor-1.pdf | FR | annexes/bibliographie/README.md |
-| https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WG1_SPM_French.pdf | https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SPM.pdf | EN - Proposition à valider | annexes/bibliographie/README.md |
-| https://www.ipcc.ch/report/ar6/wg2/resources/press/press-release-french/ | https://www.ipcc.ch/report/ar6/wg2/resources/press/press-release/ | EN - Proposition à valider | annexes/bibliographie/README.md |
+| https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WG1_SPM_French.pdf | https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SPM.pdf | EN - Validé | annexes/bibliographie/README.md |
+| https://www.ipcc.ch/report/ar6/wg2/resources/press/press-release-french/ | https://www.ipcc.ch/report/ar6/wg2/resources/press/press-release/ | EN - Validé | annexes/bibliographie/README.md |
 | https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_SummaryForPolicymakers.pdf | https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_SummaryForPolicymakers.pdf | FR | annexes/bibliographie/README.md |
-| https://www.iso.org/fr/standard/82544.html | https://www.iso.org/standard/82544.html | EN - Proposition à valider | annexes/bibliographie/README.md |
+| https://www.iso.org/fr/standard/82544.html | https://www.iso.org/standard/82544.html | EN - Validé | annexes/bibliographie/README.md |
 | https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048519395 | https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048519395 | FR | annexes/bibliographie/README.md, annexes/bibliographie/fiche-csrd.md |
 | https://www.legifrance.gouv.fr/loda/id/JORFTEXT000031974429 | https://www.legifrance.gouv.fr/loda/id/JORFTEXT000031974429 | FR | annexes/bibliographie/README.md |
 | https://www.linkedin.com/posts/pour-un-reveil-ecologique_climatique-carbone-co2-activity-6869549157326049280-yepb/ | https://www.linkedin.com/posts/pour-un-reveil-ecologique_climatique-carbone-co2-activity-6869549157326049280-yepb/ | FR | annexes/bibliographie/README.md |
@@ -86,10 +86,10 @@ Statut : `FR` (colonne EN encore en français), `EN - Validé`, `EN - Propositio
 | https://www.plancarbonegeneral.com/ | https://www.plancarbonegeneral.com/ | FR | annexes/bibliographie/README.md, annexes/faq.md |
 | https://www.plancarbonegeneral.com/approches-sectorielles/introduction | https://www.plancarbonegeneral.com/approches-sectorielles/introduction | FR | annexes/bibliographie/README.md |
 | https://www.statistiques.developpement-durable.gouv.fr/sites/default/files/2020-01/datalab-essentiel-202-risques-climatiques-janvier2020.pdf | https://www.statistiques.developpement-durable.gouv.fr/sites/default/files/2020-01/datalab-essentiel-202-risques-climatiques-janvier2020.pdf | FR | annexes/bibliographie/README.md |
-| https://actinitiative.org/fr/act-in-japan/ | https://actinitiative.org/act-in-japan/ | EN - Proposition à valider | annexes/bibliographie/fiche-act.md |
-| https://actinitiative.org/fr/act-in-latin-america/ | https://actinitiative.org/act-in-latin-america/ | EN - Proposition à valider | annexes/bibliographie/fiche-act.md |
-| https://actinitiative.org/fr/find-an-advisor/ | https://actinitiative.org/find-an-advisor/ | EN - Proposition à valider | annexes/bibliographie/fiche-act.md |
-| https://actinitiative.org/fr/find-an-assessor/ | https://actinitiative.org/find-an-assessor/ | EN - Proposition à valider | annexes/bibliographie/fiche-act.md |
+| https://actinitiative.org/fr/act-in-japan/ | https://actinitiative.org/act-in-japan/ | EN - Validé | annexes/bibliographie/fiche-act.md |
+| https://actinitiative.org/fr/act-in-latin-america/ | https://actinitiative.org/act-in-latin-america/ | EN - Validé | annexes/bibliographie/fiche-act.md |
+| https://actinitiative.org/fr/find-an-advisor/ | https://actinitiative.org/find-an-advisor/ | EN - Validé | annexes/bibliographie/fiche-act.md |
+| https://actinitiative.org/fr/find-an-assessor/ | https://actinitiative.org/find-an-assessor/ | EN - Validé | annexes/bibliographie/fiche-act.md |
 | https://actinitiative.org/wp-content/uploads/act-adaptation_final_v.fr_dec23.pdf | https://actinitiative.org/wp-content/uploads/act-adaptation_final_v.fr_dec23.pdf | FR | annexes/bibliographie/fiche-act.md |
 | https://actinitiative.org/wp-content/uploads/pdf/act-auto-vf-2020-11-13.pdf | https://actinitiative.org/wp-content/uploads/pdf/act-auto-vf-2020-11-13.pdf | FR | annexes/bibliographie/fiche-act.md |
 | https://actinitiative.org/wp-content/uploads/pdf/act-construction-vf-2020-02-27.pdf | https://actinitiative.org/wp-content/uploads/pdf/act-construction-vf-2020-02-27.pdf | FR | annexes/bibliographie/fiche-act.md |
@@ -106,14 +106,14 @@ Statut : `FR` (colonne EN encore en français), `EN - Validé`, `EN - Propositio
 | https://actinitiative.org/wp-content/uploads/pdf/microsoft-word-act-rt-vf-2019-11-28.pdf | https://actinitiative.org/wp-content/uploads/pdf/microsoft-word-act-rt-vf-2019-11-28.pdf | FR | annexes/bibliographie/fiche-act.md |
 | https://bilans-ges.ademe.fr/ | https://bilans-ges.ademe.fr/ | FR | annexes/bibliographie/fiche-beges-r.md |
 | https://climatip.gitbook.io/methodologie-de-comptabilite-carbone-analytique | https://climatip.gitbook.io/methodologie-de-comptabilite-carbone-analytique | FR | annexes/bibliographie/fiche-cca.md |
-| https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=OJ:L_202302775 | https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202302775 | EN - Proposition à valider | annexes/bibliographie/fiche-csrd.md |
-| https://www.bing.com/work/search?msbd=%257B%2522intent%2522%253A%2522None%2522%252C%2522triggeringMode%2522%253A%2522Explicit%2522%257D&q=International%20Sustainability%20Standards%20Board | https://www.ifrs.org/groups/international-sustainability-standards-board/ | EN - Proposition à valider | annexes/bibliographie/fiche-csrd.md |
+| https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=OJ:L_202302775 | https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202302775 | EN - Validé | annexes/bibliographie/fiche-csrd.md |
+| https://www.bing.com/work/search?msbd=%257B%2522intent%2522%253A%2522None%2522%252C%2522triggeringMode%2522%253A%2522Explicit%2522%257D&q=International%20Sustainability%20Standards%20Board | https://www.ifrs.org/groups/international-sustainability-standards-board/ | EN - Validé | annexes/bibliographie/fiche-csrd.md |
 | https://ghgprotocol.org/corporate-value-chain-scope-3-standard | https://ghgprotocol.org/corporate-value-chain-scope-3-standard | FR | annexes/bibliographie/fiche-ghg-p.md |
 | https://ghgprotocol.org/ghg-protocol-cities | https://ghgprotocol.org/ghg-protocol-cities | FR | annexes/bibliographie/fiche-ghg-p.md |
 | https://ghgprotocol.org/mitigation-goal-standard | https://ghgprotocol.org/mitigation-goal-standard | FR | annexes/bibliographie/fiche-ghg-p.md |
 | https://ghgprotocol.org/product-standard | https://ghgprotocol.org/product-standard | FR | annexes/bibliographie/fiche-ghg-p.md |
-| https://ghgprotocol.org/sites/default/files/2022-12/French%20-%20Policy%20and%20Action%20Standard_0.pdf | https://ghgprotocol.org/policy-and-action-standard | EN - Proposition à valider | annexes/bibliographie/fiche-ghg-p.md |
-| https://ghgprotocol.org/sites/default/files/2022-12/Mitigation%20Goal%20Standard%20(Fran%C3%A7ais).pdf | https://ghgprotocol.org/mitigation-goal-standard | EN - Proposition à valider | annexes/bibliographie/fiche-ghg-p.md |
+| https://ghgprotocol.org/sites/default/files/2022-12/French%20-%20Policy%20and%20Action%20Standard_0.pdf | https://ghgprotocol.org/policy-and-action-standard | EN - Validé | annexes/bibliographie/fiche-ghg-p.md |
+| https://ghgprotocol.org/sites/default/files/2022-12/Mitigation%20Goal%20Standard%20(Fran%C3%A7ais).pdf | https://ghgprotocol.org/mitigation-goal-standard | EN - Validé | annexes/bibliographie/fiche-ghg-p.md |
 | https://ghgprotocol.org/sites/default/files/standards/ghg-protocol-revised.pdf | https://ghgprotocol.org/sites/default/files/standards/ghg-protocol-revised.pdf | FR | annexes/bibliographie/fiche-ghg-p.md |
 | https://ghgprotocol.org/sites/default/files/standards/ghg_project_accounting.pdf | https://ghgprotocol.org/sites/default/files/standards/ghg_project_accounting.pdf | FR | annexes/bibliographie/fiche-ghg-p.md |
 | https://ghgprotocol.org/standards-guidance | https://ghgprotocol.org/standards-guidance | FR | annexes/bibliographie/fiche-ghg-p.md |
