@@ -1,4 +1,4 @@
-# docs-de-reference-traduction — Références de traduction FR → EN
+# But du repo
 
 Repo centralisant les éléments de traduction utilisés par les différents documents et
 applicatifs internes et externes de l'ABC (méthode Bilan Carbone®, coût de l'inaction, etc.).
