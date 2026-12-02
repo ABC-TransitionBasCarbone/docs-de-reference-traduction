@@ -1,7 +1,8 @@
 # Liens externes FR → EN — methode-bilan-carbone
 
-Édition : directement sur GitHub (tableau markdown). Cellules fr/en : lien cliquable `[titre](url)` — seul le titre s'affiche, en bleu cliquable (colonne en sans équivalent EN : `[**Version anglaise**](url FR)`). Une URL FR terminée par `*` est un préfixe (`https://x.org/fr/*` → `https://x.org/en/*`).
-Statut : `FR` (colonne EN encore en français), `EN - Validé`, `EN - À valider`.
+L'édition de ce fichier se fait directement sur Github.
+Les colonnes FR et EN ont des liens cliquables sous le format `[titre](url)`. Une URL FR terminée par `*` est un préfixe (`https://x.org/fr/*` → `https://x.org/en/*`).
+La colonne Statut : `FR` signifie que le lien EN est toujours en FR, `EN - Validé` que tout est ok, `EN - À valider` qu'il faut vérifier le lien anglais.
 
 | fr | en | Statut | pages |
 |---|---|---|---|
